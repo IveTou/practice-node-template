@@ -1,6 +1,7 @@
-var person = "John";
-var age = 30;
-var sum = person + age;
+import { add, greet } from "./utils.ts";
 
+const person = "John";
+const age = 30;
 
-console.log("Hello World", sum);
+console.log(greet(person));
+console.log("Idade daqui a 5 anos:", add(age, 5));
