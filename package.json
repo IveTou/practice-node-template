@@ -1,0 +1,17 @@
+{
+    "name": "practice-node-template",
+    "version": "1.0.0",
+    "description": "Template Node.js para estudo de JavaScript e TypeScript",
+    "main": "index.js",
+    "scripts": {
+        "dev": "node --inspect --watch src/index.ts",
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "type": "commonjs",
+    "dependencies": {
+        "@types/node": "^24.19.4"
+    }
+}
