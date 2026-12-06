@@ -22,34 +22,32 @@ var Node = function (data) {
   this.right = null;
 }
 
-// Implementar com fila
-function traversal(root, queue) {
-  if (root) {
-
-    if (root.left) {
-      queue.push(root.left.data)
-    }
-    if (root.right) {
-      queue.push(root.right.data)
-    }
-
-
-    if (root.left) traversal(root.left, queue)
-    if (root.right) traversal(root.right, queue)
-  } else {
-    return
-  }
-}
-
 export function levelOrder(root) {
   var queue = [];
+  var orderStack = []
+
 
   if (root) {
-    queue.push(root.data)
-    traversal(root, queue)
+    queue.push(root)
+    orderStack.push(root.data)
   }
 
-  return queue.join(" ");
+  while (queue.length) {
+    var node = queue.shift()
+
+    if (node.left) {
+      orderStack.push(node.left.data)
+      queue.push(node.left)
+    }
+
+    if (node.right) {
+      orderStack.push(node.right.data)
+      queue.push(node.right)
+    }
+
+  }
+
+  return orderStack.join(" ");
 
 }
 
@@ -70,4 +68,5 @@ export function solution() {
   }
 
   levelOrder(tree.root);
+  //process.stdout.write(orderStack.join(" "));
 }

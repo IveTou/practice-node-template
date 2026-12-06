@@ -1,7 +1,7 @@
-import { solution as treeHeightSolution } from "./challenges/treeHeight.js";
-import { solution as levelOrderSolution } from "./challenges/levelOrder.js";
+import { solution as treeHeightSolution } from "./challenges/easy/treeHeight.js";
+import { solution as levelOrderSolution } from "./challenges/easy/levelOrder.js";
 
 
-//treeHeightSolution();
+treeHeightSolution();
 levelOrderSolution()
 
