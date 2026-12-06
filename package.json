@@ -4,8 +4,8 @@
     "description": "Template Node.js para estudo de JavaScript e TypeScript",
     "main": "index.js",
     "scripts": {
-        "dev": "node --inspect --watch src/index.ts",
-        "test": "node --test src/*.test.ts"
+        "dev": "node --inspect --watch src/index.js",
+        "test": "node --test src/"
     },
     "keywords": [],
     "author": "",
